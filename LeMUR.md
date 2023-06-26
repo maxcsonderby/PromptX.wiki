@@ -10,6 +10,10 @@ To get started, head over to the [LeMUR playground](https://www.assemblyai.com/p
 
 LeMUR has three basic features: Question & Answer, Custom Summary, and AI Coaching. We'll go over how to use these in the next session.
 
+## Usage Guidelines
+
+To use PromptX LeMUR prompts, copy and paste the respective prompts into the corresponding input field of the LeMUR playground.
+
 ## Submission Guidelines
 
 Because LeMUR has different input formats for its different features, you'll need to specify which feature you're using at the top of the prompt.
@@ -39,6 +43,9 @@ Because LeMUR has different input formats for its different features, you'll nee
 
 #### AI Coaching
 
+`> Title`
+
+`LeMUR Feature: AI Coach`
 
 `What would you like to be coached on?: How could I improve this transcript for more engagement?`
 
