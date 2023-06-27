@@ -1,6 +1,6 @@
 # PromptX
 
-PromptX is a free, open-source repository that serves as a central hub for the most effective prompts designed for Language Models (LMs) and generative AI algorithms. With a mission to unlock the full potential of generative AI, PromptX adopts a community-powered approach to harness the power of language models and generative AI algorithms.
+Prompt eXchange is a free, open-source repository that serves as a central hub for the most effective prompts designed for Language Models (LMs) and generative AI algorithms. With a mission to unlock the full potential of generative AI, PromptX adopts a community-powered approach to harness the power of language models and generative AI algorithms.
 
 ## Overview
 PromptX is built upon the belief that well-crafted prompts are essential for unlocking the true creative and intellectual capabilities of AI. By providing a comprehensive open-source prompt library, PromptX empowers researchers, developers, artists, and enthusiasts to explore the vast potential of LMs and generative AI models.
