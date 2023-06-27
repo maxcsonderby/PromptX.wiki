@@ -8,19 +8,19 @@ PromptX is built upon the belief that well-crafted prompts are essential for unl
 From text generation to image synthesis and beyond, PromptX offers a diverse collection of meticulously curated and highly performant prompts. These prompts have been carefully crafted and rigorously tested to optimize the output of LMs and generative AI models. By leveraging the collective knowledge of the community, PromptX aims to push the boundaries of these cutting-edge technologies.
 
 ## Key Features
-### 1. Comprehensive Prompt Library
+### Comprehensive Prompt Library
 PromptX hosts a vast collection of prompts that span across various domains and applications. Whether you're working on creative writing, code generation, chatbots, poetry, storytelling, or any other field that utilizes LMs, PromptX provides an extensive range of prompts to suit your needs. Our library is continuously expanding as the community contributes new prompts and shares their insights.
 
-### 2. Meticulously Curated Prompts
+### Meticulously Curated Prompts
 All prompts available in PromptX undergo a meticulous curation process. Our team of experts carefully designs, refines, and evaluates each prompt to ensure its effectiveness in generating high-quality outputs. By leveraging the collective intelligence of the community, we strive to maintain a library of prompts that consistently delivers remarkable results.
 
-### 3. Rigorous Testing and Evaluation
+### Rigorous Testing and Evaluation
 PromptX takes testing and evaluation seriously. Each prompt undergoes rigorous testing using state-of-the-art evaluation metrics and benchmarks. By objectively assessing the performance of different prompts, PromptX provides valuable insights into the strengths and weaknesses of various approaches, enabling users to make informed decisions when selecting prompts for their projects.
 
-### 4. Open Collaboration and Community-Driven Innovation
+### Open Collaboration and Community-Driven Innovation
 PromptX thrives on open collaboration and community-driven innovation. We actively encourage AI enthusiasts, professionals, and researchers to contribute to the repository by submitting their own prompts, sharing their experiences, and exchanging ideas. Through this collective effort, PromptX aims to foster a vibrant ecosystem that democratizes and decentralizes the power of AI.
 
-### 5. Documentation and Resources
+### Documentation and Resources
 PromptX offers comprehensive documentation and resources to support users in effectively utilizing prompts for LMs and generative AI models. The documentation includes guidelines on prompt design, best practices, and tutorials for incorporating prompts into different frameworks and libraries. Additionally, PromptX provides resources such as pre-trained LM models and example applications to assist users in getting started quickly.
 
 ## How to Contribute
